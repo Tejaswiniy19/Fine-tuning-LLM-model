@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "What is Python?",
+    "response": "Python is a high-level, interpreted programming language known for its simplicity and readability. It's widely used in web development, data science, automation, and artificial intelligence."
+  },
+  {
+    "instruction": "How do I create a list in Python?",
+    "response": "You can create a list in Python using square brackets. For example: my_list = [1, 2, 3, 4, 5] or fruits = ['apple', 'banana', 'orange']"
+  },
+  {
+    "instruction": "What is a function in Python?",
+    "response": "A function in Python is a reusable block of code that performs a specific task. You define it using the 'def' keyword followed by the function name and parentheses. For example: def greet(name): return f'Hello, {name}!'"
+  },
+  {
+    "instruction": "How do I install a package in Python?",
+    "response": "You can install Python packages using pip in the terminal. The command is: pip install package_name. For example, to install requests: pip install requests"
+  },
+  {
+    "instruction": "What is the difference between a list and a tuple?",
+    "response": "Lists are mutable (can be changed after creation) and use square brackets [], while tuples are immutable (cannot be changed) and use parentheses (). For example: my_list = [1, 2, 3] can be modified, but my_tuple = (1, 2, 3) cannot."
+  },
+  {
+    "instruction": "How do I write a for loop in Python?",
+    "response": "A for loop in Python iterates over a sequence. Syntax: for item in sequence: followed by indented code. Example: for i in range(5): print(i) will print numbers 0 to 4."
+  },
+  {
+    "instruction": "What are Python dictionaries?",
+    "response": "Dictionaries in Python are key-value pairs enclosed in curly braces. Example: person = {'name': 'John', 'age': 30}. Access values using keys: person['name'] returns 'John'."
+  },
+  {
+    "instruction": "How do I handle errors in Python?",
+    "response": "Use try-except blocks to handle errors. Example: try: result = 10/0 except ZeroDivisionError: print('Cannot divide by zero'). This catches the error and prevents the program from crashing."
+  },
+  {
+    "instruction": "What is a Python module?",
+    "response": "A module in Python is a file containing Python code that can be imported and reused. You can import modules using the 'import' statement. For example: import math allows you to use math functions like math.sqrt(16)."
+  },
+  {
+    "instruction": "How do I read a file in Python?",
+    "response": "You can read a file using the open() function. Example: with open('file.txt', 'r') as f: content = f.read(). The 'with' statement ensures the file is properly closed after reading."
+  }
+]
